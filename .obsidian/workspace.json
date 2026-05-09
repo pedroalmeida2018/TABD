@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "f1548866430c6fd6",
+    "type": "split",
+    "children": [
+      {
+        "id": "1bec9bf2547c8388",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9b784d8bfb3c9a8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/projeto/06-Agente-LangGraph/Memorias.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Memorias"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0f0758f7bfe32d37",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a3b31e0c07e81da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b1200d6ef45cb05a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de ficheiros"
+            }
+          },
+          {
+            "id": "1f58382a9cef6361",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "f871e4334daac77c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "00aa20a25f085558",
+    "type": "split",
+    "children": [
+      {
+        "id": "bb10612972476498",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8b71b912a399ccaa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/projeto/06-Agente-LangGraph/Memorias.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks para Memorias"
+            }
+          },
+          {
+            "id": "0f1340ace517fd5c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/projeto/06-Agente-LangGraph/Memorias.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links externos de Memorias"
+            }
+          },
+          {
+            "id": "38b66d2e010b2807",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "896f01c2a67c466f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "62f48167c0ca5685",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/projeto/06-Agente-LangGraph/Memorias.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Índice de Memorias"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir Quick Switcher": false,
+      "graph:Abrir Visualização de diagrama de grafo": false,
+      "canvas:Criar novo Canvas": false,
+      "daily-notes:Abrir nota de hoje": false,
+      "templates:Inserir templates": false,
+      "command-palette:Abrir paleta de comando": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "b1200d6ef45cb05a",
+  "lastOpenFiles": [
+    "docs/projeto/06-Agente-LangGraph/Ferramentas.md",
+    "docs/projeto/06-Agente-LangGraph/Estado.md",
+    "docs/projeto/06-Agente-LangGraph/Ciclo-de-Raciocinio.md",
+    "docs/projeto/05-Modelo-de-Dados/Redis-Vector-Index.md",
+    "docs/projeto/05-Modelo-de-Dados/Redis-Sessao.md",
+    "docs/projeto/05-Modelo-de-Dados/Redis-Geo-Index.md",
+    "docs/projeto/05-Modelo-de-Dados/PostGIS-Schema.md",
+    "docs/projeto/04-Stack-Tecnologica/Redis-Stack.md",
+    "docs/projeto/04-Stack-Tecnologica/PostgreSQL-PostGIS.md",
+    "docs/projeto/04-Stack-Tecnologica/LLM-Local-vs-API.md",
+    "docs/projeto/04-Stack-Tecnologica/LangChain-vs-LangGraph.md",
+    "docs/projeto/04-Stack-Tecnologica/Django.md",
+    "docs/projeto/03-Arquitetura/Visao-Geral.md",
+    "docs/projeto/03-Arquitetura/Fluxo-de-Dados.md",
+    "docs/projeto/03-Arquitetura/Componentes.md",
+    "docs/projeto/02-Conceitos-Base/RAG-vs-Agente.md",
+    "docs/projeto/02-Conceitos-Base/NoSQL-vs-Relacional.md",
+    "docs/projeto/02-Conceitos-Base/Glossario.md",
+    "docs/projeto/02-Conceitos-Base/Embeddings.md",
+    "docs/projeto/02-Conceitos-Base/Busca-Hibrida.md",
+    "docs/projeto/01-Visao/Tema.md",
+    "docs/projeto/01-Visao/Pensamento-Inicial.md",
+    "docs/projeto/01-Visao/Objetivos-Academicos.md"
+  ]
+}
